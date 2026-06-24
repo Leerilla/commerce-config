@@ -1,0 +1,4 @@
+# [user-svc 기본] 파일명이 곧 대상 서비스 이름이다(spring.application.name=user-svc).
+# user-svc가 어떤 프로파일로 떠도 이 값이 기본으로 적용된다(프로파일별 파일이 있으면 그게 덮어쓴다).
+user:
+  greeting: "안녕하세요, user-svc 기본 설정입니다 (main)"

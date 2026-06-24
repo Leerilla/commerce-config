@@ -1,0 +1,4 @@
+# [order-svc 기본] 파일명=대상 서비스 이름(spring.application.name=order-svc).
+# order-svc가 어떤 프로파일로 떠도 이 값이 기본으로 적용된다.
+order:
+  greeting: "주문 서비스 기본 설정입니다 (main)"

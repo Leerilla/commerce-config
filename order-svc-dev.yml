@@ -1,0 +1,3 @@
+# [order-svc · dev 프로파일] order-svc가 dev 프로파일로 뜰 때만 적용되어 order-svc.yml을 덮어쓴다.
+order:
+  greeting: "주문 서비스 DEV 설정입니다 (main/dev)"

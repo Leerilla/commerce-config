@@ -1,0 +1,4 @@
+# [user-svc · dev 프로파일] 파일명 규칙 {서비스}-{프로파일}.yml. user-svc가 dev 프로파일로 뜰 때만 적용된다.
+# 계층의 맨 위라 user-svc.yml의 같은 키를 덮어쓴다(application.yml < user-svc.yml < user-svc-dev.yml).
+user:
+  greeting: "안녕하세요, user-svc DEV 설정입니다 (main/dev)"
