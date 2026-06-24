@@ -2,4 +2,4 @@
 # 그 위에 서비스별/프로파일별 설정을 덮어쓴다(계층 Override의 맨 아래 단계).
 # 파일명이 application.yml이면 "모든 application"에 적용된다는 약속이다.
 commerce:
-  notice: "전사 공지: 설정은 Git 한곳에서 관리합니다 (v2)"
+  notice: "전사 공지: 설정은 Git 한곳에서 관리합니다 (v1)"
